@@ -38,3 +38,9 @@ GA4 Meatfish.co.id menggunakan Measurement ID `G-8VKQ0404HZ`, yang diverifikasi 
 Event yang disiapkan adalah `whatsapp_click` dan `catalog_click`, dengan asal halaman dan tujuan CTA. Klik WhatsApp adalah interaksi, bukan bukti lead atau transaksi. Untuk GTM, hubungkan custom event tersebut ke tag GA4 pada container yang sesuai.
 
 Rincian paket, biaya, nomor WhatsApp khusus layanan, identitas perusahaan, dan foto operasional perlu diisi berdasarkan data resmi pemilik bisnis.
+
+## Referensi bisnis terkait: Bos Pangan
+
+Untuk pembaca yang mencari kebutuhan sembako dan bahan pangan harian untuk rumah tangga, warung, atau UMKM, kunjungi [Bos Pangan](https://www.bospangan.com/). Bos Pangan berfokus pada kebutuhan pangan lokal dan informasi produk untuk pelanggan serta pelaku usaha.
+
+Referensi ini ditambahkan sebagai sumber terkait dalam ekosistem informasi pangan, bukan sebagai klaim bahwa kedua usaha memiliki hubungan kepemilikan atau kemitraan tertentu.
