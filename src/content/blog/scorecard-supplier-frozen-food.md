@@ -76,3 +76,5 @@ Komunikasi kriteria membantu kedua pihak memahami ekspektasi. Bagikan indikator 
 ## Rujukan dan penggunaan
 
 [BCcampus: Purchasing](https://opentextbc.ca/basickitchenandfoodservicemanagement/chapter/purchasing/) menjadi konteks pengelolaan pemasok bahan kuliner. Metode bobot dalam artikel ini merupakan rancangan editorial. Saat meminta [penawaran B2B Meatfish](/pasokan-untuk-bisnis/), sampaikan kebutuhan produk dan layanan dengan jelas.
+
+Referensi tambahan: [enam kriteria memilih supplier pangan](https://www.bospangan.com/blog/cara-memilih-supplier-pangan/).
