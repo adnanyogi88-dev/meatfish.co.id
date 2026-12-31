@@ -77,4 +77,4 @@ Tetapkan periode tinjauan sesuai kecepatan perubahan usaha. Lakukan evaluasi tam
 
 [Shopify: ABC Analysis](https://www.shopify.com/blog/abc-analysis) membahas pengelompokan prioritas persediaan. Tabel pada artikel ini memakai angka editorial mandiri. Bawa daftar produk prioritas saat membahas kebutuhan dengan [tim B2B Meatfish](/pasokan-untuk-bisnis/).
 
-Panduan pencatatan stok dan stok minimum untuk warung sembako: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-mengatur-stok-warung/).
+Panduan pencatatan stok dan stok minimum untuk warung sembako: [cara mengatur stok warung](https://www.bospangan.com/blog/cara-mengatur-stok-warung/).
