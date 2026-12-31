@@ -78,3 +78,5 @@ Hubungi kanal resmi Meatfish untuk mengonfirmasi produk, harga, cakupan layanan,
 ### CTA rekomendasi
 
 Ingin mengetahui pilihan produk atau peluang kemitraan yang sesuai? Hubungi tim Meatfish dan sampaikan kebutuhan, lokasi, serta kisaran skala yang Anda rencanakan agar rekomendasi lebih tepat.
+
+Referensi tambahan: [panduan memulai usaha warung sembako dari nol](https://www.bospangan.com/blog/cara-memulai-usaha-warung-sembako/).
