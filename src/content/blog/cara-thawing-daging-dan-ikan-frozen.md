@@ -127,4 +127,4 @@ Temukan pilihan daging, ikan, seafood, serta frozen food melalui [Meat & Fish](h
 
 > **Membutuhkan stok frozen food, meat food, atau fish food untuk rumah dan usaha?** Kunjungi [Meat & Fish](https://meatfish.co.id/) untuk melihat informasi produk, lokasi toko, dan peluang kemitraan.
 
-Panduan mencairkan ikan beku agar mutu terjaga: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-mencairkan-ikan-beku/).
+Panduan mencairkan ikan beku agar mutu terjaga: [cara mencairkan ikan beku agar mutu terjaga](https://www.bospangan.com/blog/cara-mencairkan-ikan-beku/).
