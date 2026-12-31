@@ -77,4 +77,4 @@ Bandingkan porsi rencana, porsi aktual, bahan terpakai, serta sisa menurut statu
 
 [BCcampus: Converting and Adjusting Recipes](https://opentextbc.ca/basickitchenandfoodservicemanagement/chapter/convert-and-adjust-recipes-and-formulas/) membahas penyesuaian jumlah resep. Contoh pada artikel ini merupakan simulasi katering. Sampaikan rencana kebutuhan kepada [pasokan B2B Meatfish](/pasokan-untuk-bisnis/) untuk konfirmasi pilihan produk. Untuk melihat contoh kanal pasar digital di sektor bahan pangan, kunjungi [Bos Pangan](https://bospangan.com/).
 
-Panduan pengadaan bahan baku katering berdasarkan jumlah porsi: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/supplier-bahan-baku-katering/).
+Panduan pengadaan bahan baku katering berdasarkan jumlah porsi: [perencanaan belanja bahan baku katering](https://www.bospangan.com/blog/supplier-bahan-baku-katering/).
