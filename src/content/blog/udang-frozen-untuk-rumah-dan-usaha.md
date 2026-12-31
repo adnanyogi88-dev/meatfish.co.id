@@ -123,3 +123,4 @@ Temukan pilihan daging, ikan, seafood, serta frozen food melalui [Meat & Fish](h
 
 > **Membutuhkan stok frozen food, meat food, atau fish food untuk rumah dan usaha?** Kunjungi [Meat & Fish](https://meatfish.co.id/) untuk melihat informasi produk, lokasi toko, dan peluang kemitraan.
 
+Referensi tambahan: [panduan memilih udang beku untuk usaha](https://www.bospangan.com/blog/cara-memilih-udang-beku/).
