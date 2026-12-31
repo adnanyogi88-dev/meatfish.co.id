@@ -316,4 +316,4 @@ Untuk membahas pilihan produk dan peluang kerja sama, kunjungi [Gabung Kemitraan
 - Permendag Nomor 25 Tahun 2025 tentang tata cara penerbitan STPW: https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-25-tahun-2025-tentang-tata-cara-penerbitan-surat-tanda-pendaftaran-waralaba-oleh-pemerintah-daerah-1
 - Angka konsumsi ikan masyarakat Indonesia tahun 2025: https://kkp.go.id/unit-kerja/sj/publikasi/infografis-detail/angka-konsumsi-ikan-masyarakat-indonesia-tahun-2025.html
 
-Panduan menentukan harga jual dan margin sembako: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-menentukan-harga-jual-sembako/).
+Panduan menentukan harga jual dan margin sembako: [cara menentukan harga jual dan margin sembako](https://www.bospangan.com/blog/cara-menentukan-harga-jual-sembako/).
