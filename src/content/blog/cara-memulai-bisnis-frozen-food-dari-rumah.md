@@ -69,4 +69,4 @@ Langkah yang terencana membantu bisnis berkembang dengan fondasi yang lebih kuat
 
 *Catatan: Informasi ini bersifat edukatif. Harga, ketersediaan produk, syarat pasokan, dan ketentuan kemitraan dapat berubah; konfirmasikan informasi terkini melalui kanal resmi Meatfish.*
 
-Panduan memulai usaha warung sembako dari nol: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-memulai-usaha-warung-sembako/).
+Panduan memulai usaha warung sembako dari nol: [panduan memulai usaha warung sembako dari nol](https://www.bospangan.com/blog/cara-memulai-usaha-warung-sembako/).
