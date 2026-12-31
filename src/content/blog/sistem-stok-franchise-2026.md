@@ -51,3 +51,5 @@ Tidak ada bisnis yang memberikan kepastian keuntungan. Hasil dipengaruhi lokasi,
 Mulailah dari rincian investasi, isi paket, biaya berkala, contoh perjanjian, dukungan operasional, dan asumsi yang digunakan dalam simulasi usaha.
 ### Kapan sebaiknya keputusan dibuat?
 Setelah calon mitra memahami kontrak, memiliki dana cadangan, memvalidasi pasar, dan menerima jawaban yang jelas atas pertanyaan penting.
+
+Referensi tambahan: [panduan mengatur stok warung secara terencana](https://www.bospangan.com/blog/cara-mengatur-stok-warung/).
