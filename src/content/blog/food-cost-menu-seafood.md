@@ -77,3 +77,5 @@ Perbarui ketika harga, pemasok, ukuran porsi, atau komposisi berubah. Simpan tan
 ## Rujukan perhitungan
 
 [BCcampus: Controlling Food Costs](https://opentextbc.ca/basickitchenandfoodservicemanagement/chapter/controlling-food-costs/) memberi dasar hubungan resep, porsi, dan biaya. Untuk membahas pilihan bahan, sampaikan spesifikasi menu kepada [tim pasokan Meatfish](/pasokan-untuk-bisnis/).
+
+Panduan menghitung HPP makanan untuk UMKM kuliner: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-menghitung-hpp-makanan/).
