@@ -69,3 +69,4 @@ Keyword **udang beku** memiliki potensi kuat karena dekat dengan kebutuhan pembe
 
 Jika Anda membutuhkan bahan protein yang praktis untuk rumah tangga, restoran, katering, hotel, atau usaha kuliner, jadikan Meatfish sebagai referensi belanja dan pemasok produk frozen berkualitas.
 
+Referensi tambahan: [cara memilih udang beku yang bagus untuk restoran](https://www.bospangan.com/blog/cara-memilih-udang-beku/).
