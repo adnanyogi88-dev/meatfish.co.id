@@ -58,3 +58,5 @@ Ayam fillet berkualitas tinggi menghasilkan susut bobot masak yang wajar berkisa
 Ayam fillet beku wajib dikemas dalam plastik food-grade kedap udara dengan berat bersih per pak yang konsisten, misalnya 1 kg atau 2 kg per kantong. Pisahkan penyimpanan ayam mentah dari produk daging sapi dan olahan matang untuk mencegah kontaminasi silang Salmonella.
 
 Diskusikan kebutuhan pasokan ayam fillet dalam volume rutin bersama tim [pasokan untuk bisnis](/pasokan-untuk-bisnis/) untuk mengamankan stabilitas harga dan kualitas pengiriman mingguan Anda.
+
+Referensi tambahan: [panduan memilih ayam potong untuk kebutuhan usaha](https://www.bospangan.com/blog/ayam-potong-panduan-memilih-mutu-pasokan/).
