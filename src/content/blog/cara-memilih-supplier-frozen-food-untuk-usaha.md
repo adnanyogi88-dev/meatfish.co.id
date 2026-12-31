@@ -70,3 +70,5 @@ Langkah yang terencana membantu bisnis berkembang dengan fondasi yang lebih kuat
 *Catatan: Informasi ini bersifat edukatif. Harga, ketersediaan produk, syarat pasokan, dan ketentuan kemitraan dapat berubah; konfirmasikan informasi terkini melalui kanal resmi Meatfish.*
 
 Enam kriteria memilih supplier pangan: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-memilih-supplier-pangan/).
+
+Panduan supplier bahan pangan untuk UMKM: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/supplier-bahan-pangan-umkm/).
