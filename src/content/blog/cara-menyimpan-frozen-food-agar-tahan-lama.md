@@ -127,4 +127,4 @@ Temukan pilihan daging, ikan, seafood, serta frozen food melalui [Meat & Fish](h
 
 > **Membutuhkan stok frozen food, meat food, atau fish food untuk rumah dan usaha?** Kunjungi [Meat & Fish](https://meatfish.co.id/) untuk melihat informasi produk, lokasi toko, dan peluang kemitraan.
 
-Panduan penyimpanan bahan pokok agar lebih awet: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/cara-menyimpan-bahan-pokok/).
+Panduan penyimpanan bahan pokok agar lebih awet: [cara menyimpan bahan pokok agar lebih awet](https://www.bospangan.com/blog/cara-menyimpan-bahan-pokok/).
