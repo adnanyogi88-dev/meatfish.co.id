@@ -57,3 +57,5 @@ Tetapkan tanggal cutoff faktur yang jelas dalam satu bulan, misalnya pengiriman 
 Jika restoran menghadapi penurunan omzet musiman yang berpotensi menunda pembayaran tagihan, segera komunikasikan kepada pemasok sebelum tanggal jatuh tempo tiba. Jelaskan kondisi operasional secara jujur dan ajukan skema pembayaran bertahap.
 
 Distributor yang profesional lebih menghargai komunikasi proaktif daripada pembeli yang sulit dihubungi saat ditagih. Hubungi tim [pasokan untuk bisnis](/pasokan-untuk-bisnis/) untuk mendiskusikan skema kemitraan pasokan bahan baku yang fleksibel dan berkelanjutan.
+
+Referensi tambahan: [panduan memilih supplier bahan baku restoran](https://www.bospangan.com/blog/supplier-bahan-baku-restoran/).
