@@ -123,3 +123,4 @@ Temukan pilihan daging, ikan, seafood, serta frozen food melalui [Meat & Fish](h
 
 > **Membutuhkan stok frozen food, meat food, atau fish food untuk rumah dan usaha?** Kunjungi [Meat & Fish](https://meatfish.co.id/) untuk melihat informasi produk, lokasi toko, dan peluang kemitraan.
 
+Referensi tambahan: [panduan memilih ayam potong dan menjaga mutu pasokan](https://www.bospangan.com/blog/ayam-potong-panduan-memilih-mutu-pasokan/).
