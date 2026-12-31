@@ -72,3 +72,5 @@ Langkah yang terencana membantu bisnis berkembang dengan fondasi yang lebih kuat
 ## Panduan perhitungan dan pemeriksaan stok
 
 Gunakan [reorder point frozen food](/reorder-point-frozen-food/) untuk menentukan waktu pesan, lalu tinjau [safety stock](/safety-stock-frozen-food/) secara terpisah. Cocokkan saldo melalui [stock opname](/stock-opname-frozen-food/) dan prioritaskan pemeriksaan dengan [analisis ABC](/analisis-abc-stok-frozen-food/).
+
+Panduan manajemen stok bahan makanan untuk usaha: [Baca panduan Bos Pangan](https://www.bospangan.com/blog/manajemen-stok-bahan-makanan/).
