@@ -78,3 +78,5 @@ Periksa satuan, penghitungan, dokumen, serta prosedur serah terima. Gunakan [sto
 ## Rujukan pencatatan pergerakan
 
 [GS1: How Does Traceability Work?](https://support.gs1.org/support/solutions/articles/43000734475/) menjelaskan pentingnya identitas dan catatan pergerakan. Format transfer di sini merupakan contoh editorial. Jika usaha membutuhkan pasokan tambahan, konsultasikan kebutuhan melalui [layanan B2B Meatfish](/pasokan-untuk-bisnis/).
+
+Referensi tambahan: [panduan manajemen stok bahan makanan](https://www.bospangan.com/blog/manajemen-stok-bahan-makanan/).
