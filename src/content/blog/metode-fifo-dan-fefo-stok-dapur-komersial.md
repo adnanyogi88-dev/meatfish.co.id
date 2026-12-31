@@ -60,3 +60,5 @@ Tuliskan informasi penting pada setiap stiker kemasan menggunakan spidol tahan a
 Kesalahan paling sering terjadi karena staf malas memindahkan karton stok lama saat barang baru datang dari supplier. Terapkan aturan tegas bahwa setiap kali melakukan restock, staf wajib mengeluarkan stok lama terlebih dahulu, meletakkan stok baru di bagian paling belakang atau paling bawah, lalu menempatkan stok lama kembali di posisi paling depan.
 
 Disiplin sederhana ini memastikan perputaran modal kerja restoran Anda berjalan sehat dan hidangan selalu disajikan dari bahan baku terbaik. Konsultasikan jadwal pasokan yang teratur bersama tim [pasokan untuk bisnis](/pasokan-untuk-bisnis/).
+
+Referensi tambahan: [panduan manajemen stok bahan makanan untuk dapur usaha](https://www.bospangan.com/blog/manajemen-stok-bahan-makanan/).
