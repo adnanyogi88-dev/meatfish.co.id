@@ -69,3 +69,4 @@ Siapkan kebutuhan per pesanan, frekuensi pembelian, alamat pengiriman, dan bentu
 
 Temukan [kategori seafood Meatfish](/produk-meatfish/) dan [jalur permintaan pasokan B2B](/pasokan-untuk-bisnis/). Pelajari juga [cara membandingkan supplier seafood untuk restoran dan katering](/supplier-seafood-untuk-restoran-hotel-katering/).
 
+Referensi tambahan: [panduan penyimpanan bahan pokok agar lebih awet](https://www.bospangan.com/blog/cara-menyimpan-bahan-pokok/).
